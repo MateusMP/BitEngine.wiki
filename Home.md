@@ -12,7 +12,7 @@ The API may change at any moment.
 * [STB_IMAGE](https://github.com/nothings/stb)
 * [JSON](https://github.com/nlohmann/json)
 * [GTEST](https://github.com/google/googletest) For Unit testing
-* [IMGUI](https://github.com/ocornut/imgui) For general UI (optional)
+* [Dear ImGui](https://github.com/ocornut/imgui) For general UI (optional)
 
 ## Currently supports:
 

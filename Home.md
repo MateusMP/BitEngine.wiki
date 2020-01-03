@@ -62,8 +62,8 @@ The API may change at any moment.
 
 ## Building
 Clone the repository with all submodules:
-git clone --recurse-submodules https://github.com/MateusMP/BitEngine.git
+`git clone --recurse-submodules https://github.com/MateusMP/BitEngine.git`
 
 Use premake5 to generate project files for your IDE of preference:
-premake5 vs2017
-premake5 gmake2
+`premake5 vs2017`
+`premake5 gmake2`

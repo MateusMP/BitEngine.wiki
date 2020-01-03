@@ -18,17 +18,18 @@ The API may change at any moment.
 ### General Engine
 **Resource Management**
 * Resource Loader => Providing async resource loading. May reload any resource at any time.
-* Generic Resource Meta => May be used to specify details for any type of resource.
-* Texture Manager => Default texture manager for OpenGL.
+* Generic Resource Metadata => May be used to specify details for any type of resource.
+* OpenGL Texture Manager => Default texture manager.
+* OpenGL Shader Manager => Default shader manager.
 * Sprite Manager => General Sprite manager.
 
 **Task Management**
 * Easily create async jobs to speedup heavy tasks!
 * Support task dependencies
-* Execution thread control
+* Thread control execution (easy management of what should be executed on the main thread)
 
 **Reflection**
-* Basic API for creating reflection data for classes, may be used to build a visual editor.
+* Basic API to create reflection data for classes, may be used to build a visual editor.
 
 **Graphics**
 * Generic shader interface to build custom render modes
@@ -40,7 +41,7 @@ The API may change at any moment.
 **2D:**
 * Tranform2D
 * Camera2D
-* Sprite2D - OpenGL 2, 3 and 4 for 2D Sprite rendering.
+* Sprite2D
 
 **3D:** (in rework)
 * Transform3D
@@ -49,9 +50,9 @@ The API may change at any moment.
 **General:**
 * GameLogic - C++ class used to add some game logic functionality to entities.
 
-### Default Backends
+### Available Platform Backends
 * GLFW - Input and Video (OpenGL) Systems
-* OpenGL 2.0+ - 2D Rendering
+* OpenGL 2.0+ - only 2D rendering for now
 
 ## Plans:
 * + Default 3D mesh rendering module
@@ -60,4 +61,9 @@ The API may change at any moment.
 * + Audio
 
 ## Building
-* CMake - CMake will download and compile all dependencies for you.
+Clone the repository with all submodules:
+git clone --recurse-submodules https://github.com/MateusMP/BitEngine.git
+
+Use premake5 to generate project files for your IDE of preference:
+premake5 vs2017
+premake5 gmake2

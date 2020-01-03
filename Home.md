@@ -71,3 +71,15 @@ The API may change at any moment.
 `premake5 vs2017`
 
 `premake5 gmake2`
+
+3. Build and install glew 2.1.0
+
+* On Windows, use the prebuilt binaries: [glew-2.1.0-win32.zip](https://github.com/nigels-com/glew/releases/download/glew-2.1.0/glew-2.1.0-win32.zip)
+
+Extract to folder `BitEngine/dependencies/glew-2.1.0`
+
+
+* On Linux, download sources and build the library as original library documentation.
+(current premake build uses hardcoded path for windows binaries, you'll need to change the premake5 file)
+
+

@@ -14,6 +14,21 @@ The API may change at any moment.
 * [GTEST](https://github.com/google/googletest) For Unit testing
 * [Dear ImGui](https://github.com/ocornut/imgui) For general UI (optional)
 
+
+## Building
+1. Clone the repository with all submodules:
+
+`git clone --recurse-submodules https://github.com/MateusMP/BitEngine.git`
+
+2. Use premake5 to generate project files for your IDE of preference:
+
+`premake5 vs2017`
+
+`premake5 gmake2`
+
+3. Build using the generated project files.
+
+
 ## Currently supports:
 
 ### General Engine

@@ -61,17 +61,4 @@ The API may change at any moment.
 * + Android support
 * + Audio
 
-## Building
-1. Clone the repository with all submodules:
-
-`git clone --recurse-submodules https://github.com/MateusMP/BitEngine.git`
-
-2. Use premake5 to generate project files for your IDE of preference:
-
-`premake5 vs2017`
-
-`premake5 gmake2`
-
-3. Build using the generated project files.
-
 
